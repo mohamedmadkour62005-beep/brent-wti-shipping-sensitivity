@@ -1,4 +1,4 @@
 cost_case,total_cost_usd_per_bbl,positive_screen_days,positive_screen_day_rate_pct,positive_screen_episodes,median_indicative_netback_usd_per_bbl,maximum_indicative_netback_usd_per_bbl
-low_cost,4.2500,1361,45.7633,116,-0.3250,50.0900
-base_cost,5.2500,999,33.5911,124,-1.3250,49.0900
-high_cost,6.7500,581,19.5360,98,-2.8250,47.5900
+low_cost,4.2500,1364,45.8179,116,-0.3200,50.0900
+base_cost,5.2500,1002,33.6580,124,-1.3200,49.0900
+high_cost,6.7500,583,19.5835,99,-2.8200,47.5900
